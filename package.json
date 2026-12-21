@@ -21,7 +21,7 @@
   "devDependencies": {
     "@changesets/changelog-github": "0.7.0",
     "@changesets/cli": "2.31.0",
-    "@types/bun": "1.3.14",
+    "@types/bun": "catalog:",
     "postcss-html": "^1.8.1",
     "prettier": "^3.9.6",
     "prettier-plugin-organize-imports": "^4.3.0",
