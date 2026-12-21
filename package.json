@@ -23,7 +23,7 @@
     "@changesets/cli": "2.31.0",
     "@types/bun": "catalog:",
     "postcss-html": "^1.8.1",
-    "prettier": "^3.9.6",
+    "prettier": "catalog:",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-svelte": "^4.1.0",
     "sort-package-json": "^3.6.1",
