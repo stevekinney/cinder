@@ -95,7 +95,6 @@ jobs:
           echo "NPM_CONFIG_USERCONFIG=$HOME/.npmrc" >> "$GITHUB_ENV"
           cat > "$HOME/.npmrc" <<'EOF'
           registry=https://registry.npmjs.org/
-          always-auth=false
           EOF
 
       - name: Upgrade npm

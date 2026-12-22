@@ -120,7 +120,6 @@ jobs:
           cat > "$HOME/.npmrc" <<'EOF'
           registry=https://registry.npmjs.org/
           //registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}
-          always-auth=true
           EOF
 
       - name: Upgrade npm
